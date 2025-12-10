@@ -1,0 +1,38 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.pyc
+
+# Virtual Envs
+venv/
+.venv/
+
+# Outputs
+outputs/*.json
+!outputs/.gitkeep
+
+# Node
+wpp-bot/node_modules/
+wpp-bot/tokens/
+
+# Local data
+wpp-bot/data/
+
+# External server clone (do not commit)
+wppconnect-server/
+references/open-skills/
+
+# Pytest
+.pytest_cache/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Notebooks
+.ipynb_checkpoints/
